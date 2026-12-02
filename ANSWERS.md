@@ -10,7 +10,7 @@ Fingerprint: 6aa66509
 
 ## AI-use declaration
 
-(About half a page: which assistants or tools you used and for what. If you used none, say so.)
+I used ChatGPT to help with the calculations and numerical parts of the assignment. I also used ChatGPT to check my calculations, verify the accuracy of the results, and explain what the numbers mean. I reviewed the outputs and used them to prepare my final answers.
 
 ## Part 1: Agent or workflow?
 
@@ -89,25 +89,25 @@ These changes will preserve normal internal operations while reducing the risk o
 
 ### Q1
 
-Number:
-Why (at most 40 words):
+Number: 2.8
+Why (at most 40 words): Higher thinking budgets increase token costs significantly. Even though accuracy improves, the cost per correct answer can become much higher, so additional reasoning is not always economically efficient
 
 ### Q2
 
-Number:
-Why (at most 40 words):
+Number: 8662
+Why (at most 40 words): Loading only the required skill reduces context size, token costs, and unnecessary information. In multi-step agent runs, this saving accumulates across steps, improving efficiency and reducing repeated processing
 
 ### Q3
 
-Number:
-Why (at most 40 words):
+Number: 1173.3000000000002
+Why (at most 40 words): With γ = 0, the agent considers only the immediate reward and ignores future consequences. This can lead to short-term decisions that maximize quick rewards but harm long-term business results
 
 ### Q4
 
-Number:
-Why (at most 40 words):
+Number: -284000.0
+Why (at most 40 words): A better reward should prioritize correctly closed invoices, penalize incorrect closures, and account for delays. An agent could still game it by avoiding difficult invoices, so human review and completion targets are needed
 
 ### Q5
 
-Number:
-Why (at most 40 words):
+Number: 113400
+Why (at most 40 words): A function approximator can generalize across states and reduce memory requirements. However, it may make inaccurate predictions for unfamiliar situations, so testing and safety checks are necessary

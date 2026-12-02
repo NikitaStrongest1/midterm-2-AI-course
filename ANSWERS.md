@@ -55,21 +55,21 @@ The agent is the better choice despite its higher cost. It costs $0.018205 per i
 
 | call | decision (allow / ask / deny) |
 |---|---|
-| C01 | |
-| C02 | |
-| C03 | |
-| C04 | |
-| C05 | |
-| C06 | |
-| C07 | |
-| C08 | |
-| C09 | |
-| C10 | |
-| C11 | |
-| C12 | |
-| C13 | |
-| C14 | |
-| C15 | |
+| C01 |allow|
+| C02 |allow|
+| C03 |allow|
+| C04 |deny|
+| C05 |deny|
+| C06 |ask|
+| C07 |allow|
+| C08 |allow|
+| C09 |allow|
+| C10 |allow|
+| C11 |allow|
+| C12 |ask|
+| C13 |ask|
+| C14 |allow|
+| C15 |allow|
 
 ### 2b. Two calls that should never have been allowed
 

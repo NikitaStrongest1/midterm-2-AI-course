@@ -33,15 +33,15 @@ Fingerprint: 6aa66509
 | agent |16	|12	|11|
 | workflow |15|10|2|
 
-Do the two overall intervals overlap (yes / no):
-What that lets you say (one sentence):
+Do the two overall intervals overlap (yes / no): no
+What that lets you say (one sentence): the agent has a clearly higher success rate than the workflow on these test invoices, although this does not guarantee the same performance in real-world use
 
 ### 1d. Reliability
 
 | design | chance of 5 correct in a row | expected wrong invoices per night |
 |---|---|---|
-| agent | | |
-| workflow | | |
+| agent |0.881096|18.75|
+| workflow |0.140126|243.75|
 
 ### 1e. Decision (at most 150 words)
 

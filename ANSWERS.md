@@ -30,8 +30,8 @@ Fingerprint: 6aa66509
 
 | design | kzt (of 16) | usd (of 12) | messy (of 12) |
 |---|---|---|---|
-| agent | | | |
-| workflow | | | |
+| agent |16	|12	|11|
+| workflow |15|10|2|
 
 Do the two overall intervals overlap (yes / no):
 What that lets you say (one sentence):

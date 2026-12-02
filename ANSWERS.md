@@ -25,8 +25,8 @@ Fingerprint: 6aa66509
 
 | design | correct (of 40) | success rate | lower | upper |
 |---|---|---|---|---|
-| agent | | | | |
-| workflow | | | | |
+| agent |39|0.9750|0.8712|0.9956|
+| workflow |27|0.6750|0.5202|0.7992|
 
 | design | kzt (of 16) | usd (of 12) | messy (of 12) |
 |---|---|---|---|

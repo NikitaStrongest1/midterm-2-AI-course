@@ -46,7 +46,7 @@ What that lets you say (one sentence): the agent has a clearly higher success ra
 ### 1e. Decision (at most 150 words)
 
 Chosen design (agent / workflow / hybrid):
-
+The agent is the better choice despite its higher cost. It costs $0.018205 per invoice compared with $0.006164 for the workflow, resulting in an additional annual cost of approximately $3296.07. However, the agent achieves 97.5% accuracy (39/40), while the workflow achieves only 67.5% (27/40). The confidence intervals do not overlap, suggesting a meaningful difference in performance. The agent performs particularly well on messy invoices (11/12), while the workflow handles only 2/12 correctly. The probability of five consecutive correct answers is also much higher for the agent (0.8811 vs 0.1401). I choose the agent because avoiding incorrect invoice decisions is more important than minimizing token costs. The trade-off is higher operating cost and greater model complexity.
 (Your decision, using cost, intervals, the invoice types and reliability. Say what you give up.)
 
 ## Part 2: The harness that says no
